@@ -1,0 +1,118 @@
+body{
+    background-color: blue;
+}
+header{
+    background-color: aqua;
+    width: 100%;
+    height: 150px;
+}
+h1{
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20px;
+
+}
+nav{text-decoration: none;}
+
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 20px;
+
+}
+navul{
+    list-style-type: none;
+    text-align: center;
+    padding-top: 30px;
+
+}
+nav a:hover{
+    color: rgb(207, 38, 38);
+    background-color: rgb(218, 190, 190);
+    border-radius: 10px;
+    padding: 5px;
+}
+main{
+   
+    width: 90%;;
+}
+main h2{
+    font-size: 16px;
+    color: tomato;
+}
+section{
+    width: 100%
+    height 400px
+background-color: cadetblue;
+margin-top: 10px;
+}
+section#cursos{
+    height: 400px;
+}
+section#slides{
+    height: 200px
+}
+section#imagens{
+    height: 500px
+}
+section#tabelas{
+    height: 300px
+}
+section#contatos{
+    height: 200px
+}
+.filtro .itens{
+    display:flex;
+    list-style:none
+    margin-right: 30px
+    gap: 15px;
+}
+.filtro .itens li{
+    background-color: rgb(145, 28, 28);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.filtro .itens li:hover{
+    background-color: lightgrey;
+}
+.article{
+ 
+  border-radius: 5px
+}
+article p{
+    text-align: justify
+}
+.figuras{
+    display: flex;
+    justify-content: center
+}
+.figuras img{
+    width: 200px
+    height: 200px
+    margin: 10px
+}
+.figuras img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+table{
+    width: 100%
+    border-collapse: collapse;
+}
+thead{
+background-color: darkblue;
+color: white;
+}
+th;, td{
+    border-bottom: 1px solid black;
+    padding: 12px;
+    text-align: center;
+}
+tbody tr: hover{
+    background-color: lightblue;
+
+}
